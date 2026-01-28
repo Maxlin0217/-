@@ -1,0 +1,7 @@
+{
+  "name": "SmartHaul - 貨運拼車回頭車媒合系統",
+  "description": "專為貨車司機設計的 AI 智能拼車與回頭車媒合平台，優化路徑、自動派單並處理金流。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
